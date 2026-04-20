@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EvoPrompt - AI Prompt Evolution</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1 class="glitch" data-text="EvoPrompt">EvoPrompt</h1>
+            <p class="subtitle">Evolutionary & Adversarial Prompt Intelligence Engine</p>
+        </header>
+
+        <main>
+            <section class="input-section panel">
+                <h2><i class="fa-solid fa-seedling"></i> Initial Seed</h2>
+                <div class="input-group">
+                    <textarea id="seed-input"
+                        placeholder="Enter your baseline prompt here (e.g., 'Write a story about a robot')..."
+                        rows="3" aria-label="Initial Seed Prompt"></textarea>
+                </div>
+                <div class="controls">
+                    <button id="evolve-btn" class="btn primary-btn" type="button">
+                        <span class="btn-text">Evolve Prompts <i class="fa-solid fa-dna" aria-hidden="true"></i></span>
+                    </button>
+                    <button id="iterate-btn" class="btn secondary-btn hidden" type="button">
+                        <span class="btn-text">Next Generation <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                    </button>
+                </div>
+
+                <div id="status-container" class="status-container hidden" aria-live="polite" aria-atomic="true">
+                    <div class="loader"></div>
+                    <div id="status-text" class="status-text">Initializing Engine...</div>
+                    <div class="progress-bar-container">
+                        <div id="progress-bar" class="progress-bar"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="results-section" class="results-section hidden" aria-live="polite">
+                <div class="results-header">
+                    <h2><i class="fa-solid fa-network-wired"></i> Generation <span id="generation-counter">1</span>
+                        Results</h2>
+                </div>
+                <div id="cards-container" class="cards-container">
+                    <!-- Cards will be generated here -->
+                </div>
+
+                <div class="qna-section panel">
+                    <h3><i class="fa-solid fa-circle-question"></i> Understanding Your Results</h3>
+                    
+                    <div class="qna-item">
+                        <h4>On what basis are the marks provided?</h4>
+                        <p>Each prompt variation is executed and then aggressively critiqued by an adversarial AI. A final evaluator scores the prompt based on four metrics (out of 10): <strong>Clarity</strong> (how clear the prompt is), <strong>Robustness</strong> (how well it handles edge cases), <strong>Resistance</strong> (how well it survived the adversarial critique), and <strong>Practicality</strong> (usefulness of the generated output). The Total Score is the sum of these metrics (max 40).</p>
+                    </div>
+                    
+                    <div class="qna-item">
+                        <h4>What does it mean if a prompt "Survived" or got "Eliminated"?</h4>
+                        <p>The system ranks all prompt variations by their Total Score. The top 2 variations are marked as <span class="status-badge survived" style="display:inline-block; padding: 2px 6px; font-size: 0.7rem;">Survived</span> and can be used as strong candidates for your workflow. The lower-scoring prompts are <span class="status-badge eliminated" style="display:inline-block; padding: 2px 6px; font-size: 0.7rem;">Eliminated</span> due to failing the adversarial audit or scoring poorly.</p>
+                    </div>
+                    
+                    <div class="qna-item">
+                        <h4>What is Adversarial Auditing?</h4>
+                        <p>We use a secondary AI agent to act as a harsh critic. It analyzes the prompt and its output, actively searching for logical loopholes, biases, inconsistencies, or weak assumptions. A prompt only scores high if its output can withstand this intense scrutiny.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="credit">
+                <span>Designed & Developed by <a href="https://github.com/xaevx" target="_blank"
+                        class="credit-link">DenoCrispin X AntiGravity</a></span>
+                <a href="https://github.com/xaevx" target="_blank" class="github-icon"><i
+                        class="fa-brands fa-github"></i></a>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
