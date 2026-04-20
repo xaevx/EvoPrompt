@@ -2,7 +2,7 @@
 
 **Evolutionary & Adversarial Prompt Intelligence Engine**
 
-EvoPrompt is an advanced AI tool designed to automatically evolve, attack, and score your system and user prompts. Powered by a robust FastAPI backend and the ultra-fast Groq API (using the `llama-3.3-70b-versatile` model), EvoPrompt transforms a basic seed prompt into highly specific, bulletproof variations.
+EvoPrompt is an advanced AI tool designed to automatically evolve, attack, and score your system and user prompts. Powered by a robust FastAPI backend and the ultra-fast Groq API (using the `gemini-2.5-flash` model), EvoPrompt transforms a basic seed prompt into highly specific, bulletproof variations.
 
 ## Features ✨
 
@@ -16,14 +16,11 @@ EvoPrompt is an advanced AI tool designed to automatically evolve, attack, and s
 
 - **Backend**: Python, FastAPI, Uvicorn, HTTPX (Asynchronous REST API)
 - **Frontend**: Vanilla HTML, CSS (Glassmorphism & CSS Animations), JavaScript
-- **AI Engine**: Groq API (`llama-3.3-70b-versatile`)
+- **AI Engine**: Gemini API (`models/gemini-2.5-flash`)
 
 ## Installation & Setup 🚀
 
 1. **Clone the repository** (if applicable) or navigate to the project directory:
-   ```bash
-   cd EvoPrompt
-   ```
 
 2. **Install Dependencies**:
    It is recommended to use a virtual environment. Install the required Python packages:
@@ -33,9 +30,9 @@ EvoPrompt is an advanced AI tool designed to automatically evolve, attack, and s
    *(Dependencies include: `fastapi`, `uvicorn`, `httpx`, `pydantic`)*
 
 3. **Configure the API Key**:
-   In `main.py`, ensure that your Groq API key is set in the `GROQ_API_KEY` variable:
+   In `.env`, ensure that your Gemini API key is set in the `GEMINI_API_KEY` variable:
    ```python
-   GROQ_API_KEY = "your_groq_api_key_here"
+   GEMINI_API_KEY=" "
    ```
 
 4. **Run the Application**:
