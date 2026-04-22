@@ -30,7 +30,7 @@ EvoPrompt is an advanced AI tool designed to automatically evolve, attack, and s
    *(Dependencies include: `fastapi`, `uvicorn`, `httpx`, `pydantic`)*
 
 3. **Configure the API Key**:
-   In `.env`, ensure that your Gemini API key is set in the `GEMINI_API_KEY` variable:
+   In `.env`, ensure that your Gemini API key is set in the `GEMINI_API_KEY` (variable):
    ```python
    GEMINI_API_KEY=" "
    ```
